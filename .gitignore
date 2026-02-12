@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Data files (if large)
+Data/
+
+# OS
+.DS_Store
+Thumbs.db
